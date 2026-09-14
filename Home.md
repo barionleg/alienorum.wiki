@@ -3,6 +3,12 @@
 
 
 
+https://www.youtube.com/watch?v=C1hRFyCXRXM&t=295s
+
+<img width="960" height="448" alt="image" src="https://github.com/user-attachments/assets/4dcfeb9f-d708-448c-9f47-8f95367e88c5" />
+
+
+
 # Alienorum
 
 A cross-platform desktop planetarium app made using the ImGui library. https://github.com/ocornut/imgui
