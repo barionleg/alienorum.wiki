@@ -1,6 +1,8 @@
 [Welcome to the alienorum wiki!](https://github.com/barionleg/alienorum/wiki/Home)
 
+for win64:
 
+https://github.com/barionleg/alienorum/releases/tag/v1.2.1
 
 
 https://www.youtube.com/watch?v=C1hRFyCXRXM&t=295s
