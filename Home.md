@@ -1,6 +1,6 @@
 [Welcome to the alienorum wiki!](https://github.com/barionleg/alienorum/wiki/Home)
 
-lokal:  H:\Program Files\Alienorum (uninsrtalled jet)
+lokal:  H:\Program Files\Alienorum (uninstalled jet)
 
 for win64:
 
