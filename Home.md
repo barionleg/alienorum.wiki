@@ -1,5 +1,7 @@
 [Welcome to the alienorum wiki!](https://github.com/barionleg/alienorum/wiki/Home)
 
+lokal:  H:\Program Files\Alienorum (uninsrtalled jet)
+
 for win64:
 
 https://github.com/barionleg/alienorum/releases/tag/v1.2.1
